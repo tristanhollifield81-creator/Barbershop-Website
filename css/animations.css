@@ -1,0 +1,205 @@
+/* =========================
+   HERO ENTRANCE ANIMATIONS
+========================= */
+
+.hero-eyebrow {
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.hero-content h1 {
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.15s forwards;
+}
+
+.hero-description {
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.3s forwards;
+}
+
+.hero-buttons {
+    opacity: 0;
+    animation: fadeUp 0.9s ease 0.45s forwards;
+}
+
+
+/* =========================
+   GENERAL HOVER MOTION
+========================= */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    transform: skewX(-20deg);
+
+    transition: 0.5s ease;
+}
+
+.btn:hover::before {
+    left: 120%;
+}
+
+
+/* =========================
+   SERVICE CARD EFFECT
+========================= */
+
+.service-card {
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 3px;
+    height: 0;
+
+    background: var(--accent);
+
+    transition: height 0.35s ease;
+}
+
+.service-card:hover::before {
+    height: 100%;
+}
+
+
+/* =========================
+   BARBER IMAGE EFFECT
+========================= */
+
+.barber-image {
+    position: relative;
+}
+
+.barber-card:hover .barber-info h3 {
+    color: var(--accent);
+}
+
+.barber-info h3 {
+    transition: color 0.3s ease;
+}
+
+
+/* =========================
+   LOGO HOVER
+========================= */
+
+.logo {
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.logo:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   NAVIGATION LINK MOTION
+========================= */
+
+.nav-links a {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.nav-links a:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   IMAGE HOVER
+========================= */
+
+.experience-image {
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease,
+        border-color 0.5s ease;
+}
+
+.experience-image:hover {
+    transform: scale(1.015);
+
+    border-color: rgba(201, 123, 79, 0.45);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.28);
+}
+
+
+/* =========================
+   FOOTER LINKS
+========================= */
+
+.footer-links a {
+    position: relative;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.footer-links a:hover {
+    transform: translateX(4px);
+}
+
+
+/* =========================
+   KEYFRAMES
+========================= */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+    }
+}

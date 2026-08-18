@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment | Modern Barber</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                MODERN<span>BARBER</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="barbers.html">Barbers</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <a href="booking.html" class="nav-book-btn active">
+                Book Now
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- BOOKING HERO -->
+
+        <section class="booking-page-hero">
+
+            <div class="booking-page-overlay"></div>
+
+            <div class="container booking-page-hero-content">
+
+                <p class="section-label">
+                    RESERVE YOUR CHAIR
+                </p>
+
+                <h1>
+                    Book Your
+                    <span>Appointment.</span>
+                </h1>
+
+                <p>
+                    Choose your service, barber, date, and time
+                    in just a few simple steps.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING SECTION -->
+
+        <section class="booking-section section">
+
+            <div class="container booking-layout">
+
+                <!-- LEFT SIDE -->
+
+                <div class="booking-main">
+
+                    <!-- STEP 1 -->
+
+                    <div class="booking-step">
+
+                        <div class="booking-step-heading">
+
+                            <span>01</span>
+
+                            <div>
+                                <p>STEP ONE</p>
+                                <h2>Choose A Service</h2>
+                            </div>
+
+                        </div>
+
+
+                        <div class="booking-service-grid">
+
+                            <button
+                                type="button"
+                                class="booking-service-card"
+                                data-service="Signature Haircut"
+                                data-price="35"
+                                data-duration="45"
+                            >
+
+                                <strong>Signature Haircut</strong>
+
+                                <p>
+                                    Precision cut, consultation,
+                                    styling, and finishing touches.
+                                </p>
+
+                                <div>
+                                    <span>$35</span>
+                                    <small>45 min</small>
+                                </div>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="booking-service-card"
+                                data-service="Skin Fade"
+                                data-price="40"
+                                data-duration="50"
+                            >
+
+                                <strong>Skin Fade</strong>
+
+                                <p>
+                                    Detailed fade with a sharp,
+                                    clean finish and styling.
+                                </p>
+
+                                <div>
+                                    <span>$40</span>
+                                    <small>50 min</small>
+                                </div>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="booking-service-card"
+                                data-service="Beard Sculpting"
+                                data-price="20"
+                                data-duration="30"
+                            >
+
+                                <strong>Beard Sculpting</strong>
+
+                                <p>
+                                    Beard trim, shaping,
+                                    line-up, and conditioning.
+                                </p>
+
+                                <div>
+                                    <span>$20</span>
+                                    <small>30 min</small>
+                                </div>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="booking-service-card"
+                                data-service="Hair + Beard"
+                                data-price="50"
+                                data-duration="60"
+                            >
+
+                                <strong>Hair + Beard</strong>
+
+                                <p>
+                                    Complete haircut and beard
+                                    grooming experience.
+                                </p>
+
+                                <div>
+                                    <span>$50</span>
+                                    <small>60 min</small>
+                                </div>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 2 -->
+
+                    <div class="booking-step">
+
+                        <div class="booking-step-heading">
+
+                            <span>02</span>
+
+                            <div>
+                                <p>STEP TWO</p>
+                                <h2>Choose Your Barber</h2>
+                            </div>
+
+                        </div>
+
+
+                        <div class="booking-barber-grid">
+
+                            <button
+                                type="button"
+                                class="booking-barber-card"
+                                data-barber="Marcus Reed"
+                            >
+
+                                <div
+                                    class="booking-barber-image"
+                                    style="
+                                        background-image:
+                                            url('assets/images/barbers/barber-1.jpg');
+                                    "
+                                ></div>
+
+                                <strong>Marcus Reed</strong>
+
+                                <span>
+                                    Master Barber
+                                </span>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="booking-barber-card"
+                                data-barber="Andre Carter"
+                            >
+
+                                <div
+                                    class="booking-barber-image"
+                                    style="
+                                        background-image:
+                                            url('assets/images/barbers/barber-2.jpg');
+                                    "
+                                ></div>
+
+                                <strong>Andre Carter</strong>
+
+                                <span>
+                                    Fade Specialist
+                                </span>
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="booking-barber-card"
+                                data-barber="Jordan Miles"
+                            >
+
+                                <div
+                                    class="booking-barber-image"
+                                    style="
+                                        background-image:
+                                            url('assets/images/barbers/barber-3.jpg');
+                                    "
+                                ></div>
+
+                                <strong>Jordan Miles</strong>
+
+                                <span>
+                                    Senior Barber
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 3 -->
+
+                    <div class="booking-step">
+
+                        <div class="booking-step-heading">
+
+                            <span>03</span>
+
+                            <div>
+                                <p>STEP THREE</p>
+                                <h2>Select A Date</h2>
+                            </div>
+
+                        </div>
+
+
+                        <div class="booking-date-box">
+
+                            <label for="bookingDate">
+                                Appointment Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="bookingDate"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 4 -->
+
+                    <div class="booking-step">
+
+                        <div class="booking-step-heading">
+
+                            <span>04</span>
+
+                            <div>
+                                <p>STEP FOUR</p>
+                                <h2>Choose A Time</h2>
+                            </div>
+
+                        </div>
+
+
+                        <div class="booking-time-grid">
+
+                            <button type="button" class="time-slot">
+                                9:00 AM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                10:00 AM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                11:00 AM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                12:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                1:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                2:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                3:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                4:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                5:00 PM
+                            </button>
+
+                            <button type="button" class="time-slot">
+                                6:00 PM
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 5 -->
+
+                    <div class="booking-step">
+
+                        <div class="booking-step-heading">
+
+                            <span>05</span>
+
+                            <div>
+                                <p>STEP FIVE</p>
+                                <h2>Your Information</h2>
+                            </div>
+
+                        </div>
+
+
+                        <form
+                            class="booking-form"
+                            id="bookingForm"
+                        >
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="bookingFirstName">
+                                        First Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="bookingFirstName"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="bookingLastName">
+                                        Last Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="bookingLastName"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-row">
+
+                                <div class="form-group">
+
+                                    <label for="bookingEmail">
+                                        Email
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="bookingEmail"
+                                        required
+                                    >
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="bookingPhone">
+                                        Phone
+                                    </label>
+
+                                    <input
+                                        type="tel"
+                                        id="bookingPhone"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="bookingNotes">
+                                    Notes
+                                </label>
+
+                                <textarea
+                                    id="bookingNotes"
+                                    rows="4"
+                                    placeholder="Optional notes for your barber"
+                                ></textarea>
+
+                            </div>
+
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary booking-submit"
+                            >
+                                Confirm Appointment
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE SUMMARY -->
+
+                <aside class="booking-summary">
+
+                    <p class="section-label">
+                        YOUR APPOINTMENT
+                    </p>
+
+                    <h2>
+                        Booking
+                        <span>Summary.</span>
+                    </h2>
+
+
+                    <div class="summary-list">
+
+                        <div class="summary-row">
+
+                            <span>Service</span>
+
+                            <strong id="summaryService">
+                                Not selected
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <span>Barber</span>
+
+                            <strong id="summaryBarber">
+                                Not selected
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <span>Date</span>
+
+                            <strong id="summaryDate">
+                                Not selected
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <span>Time</span>
+
+                            <strong id="summaryTime">
+                                Not selected
+                            </strong>
+
+                        </div>
+
+
+                        <div class="summary-row">
+
+                            <span>Duration</span>
+
+                            <strong id="summaryDuration">
+                                —
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-total">
+
+                        <span>Total</span>
+
+                        <strong id="summaryPrice">
+                            $0
+                        </strong>
+
+                    </div>
+
+
+                    <p class="booking-summary-note">
+                        Your appointment is not reserved
+                        until confirmation is completed.
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    MODERN<span>BARBER</span>
+                </a>
+
+                <p>
+                    Modern grooming.
+                    Timeless craftsmanship.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Explore</h4>
+
+                <a href="services.html">Services</a>
+                <a href="barbers.html">Barbers</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Visit</h4>
+
+                <p>123 Main Street</p>
+                <p>Your City, ST 00000</p>
+                <p>(555) 555-5555</p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h4>Hours</h4>
+
+                <p>Mon – Fri: 9AM – 7PM</p>
+                <p>Saturday: 9AM – 6PM</p>
+                <p>Sunday: Closed</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Modern Barber. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- =========================
+     BOOKING CONFIRMATION MODAL
+========================= -->
+
+<div class="booking-modal" id="bookingModal">
+
+    <div class="booking-modal-backdrop"></div>
+
+    <div class="booking-modal-card">
+
+        <button
+            type="button"
+            class="booking-modal-close"
+            id="bookingModalClose"
+            aria-label="Close confirmation"
+        >
+            ✕
+        </button>
+
+        <div class="booking-modal-icon">
+            ✓
+        </div>
+
+        <p class="section-label">
+            APPOINTMENT CONFIRMED
+        </p>
+
+        <h2>
+            You’re
+            <span>Booked.</span>
+        </h2>
+
+        <p class="booking-modal-message" id="bookingModalMessage">
+            Your appointment has been successfully reserved.
+        </p>
+
+        <div class="booking-modal-details">
+
+            <div class="booking-modal-row">
+                <span>Service</span>
+                <strong id="modalService">—</strong>
+            </div>
+
+            <div class="booking-modal-row">
+                <span>Barber</span>
+                <strong id="modalBarber">—</strong>
+            </div>
+
+            <div class="booking-modal-row">
+                <span>Date</span>
+                <strong id="modalDate">—</strong>
+            </div>
+
+            <div class="booking-modal-row">
+                <span>Time</span>
+                <strong id="modalTime">—</strong>
+            </div>
+
+            <div class="booking-modal-row">
+                <span>Duration</span>
+                <strong id="modalDuration">—</strong>
+            </div>
+
+            <div class="booking-modal-row booking-modal-total">
+                <span>Total</span>
+                <strong id="modalPrice">$0</strong>
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            class="btn btn-primary booking-modal-done"
+            id="bookingModalDone"
+        >
+            Done
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
